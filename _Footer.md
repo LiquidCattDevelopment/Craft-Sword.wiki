@@ -9,4 +9,7 @@ how to use sword and potion in craft sword!
 ***
 
 ``POTION``
+
+***
+
 ![image](https://user-images.githubusercontent.com/119677499/205308260-ff5ddac7-070e-4582-8b2f-1354fe40e8f6.png)
